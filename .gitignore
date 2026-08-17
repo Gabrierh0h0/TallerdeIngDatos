@@ -1,0 +1,28 @@
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & logs
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw Cache data
+apis/_raw_cache/
+_raw_cache/
+
+# Parquet datasets
+*.parquet
+
+# VS Code / IDE settings
+.vscode/
+.idea/

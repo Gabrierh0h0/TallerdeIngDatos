@@ -1,0 +1,17 @@
+name: taller1
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - selenium
+  - beautifulsoup4
+  - pandas
+  - pyarrow
+  - requests
+  - python-dotenv
+  - jupyter
+  - matplotlib
+  - seaborn
+  - webdriver-manager
+  - pip
